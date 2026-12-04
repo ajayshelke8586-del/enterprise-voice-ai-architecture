@@ -1,84 +1,25 @@
-# Enterprise Voice AI Architecture: Sub-500ms Full-Duplex Agent Stack
+# Enterprise Voice AI Architecture (Sub-200ms Edge WebRTC)
 
-[![NPM Package](https://img.shields.io/badge/NPM-panthm--voice--client-cb3837?style=for-the-badge&logo=npm)](https://www.npmjs.com/package/panthm-voice-client)
-[![GitHub Pages](https://img.shields.io/badge/Live_Blueprint-GitHub_Pages-blue?style=for-the-badge&logo=github)](https://ajayshelke8586-del.github.io/enterprise-voice-ai-architecture/)
-[![Engineered By](https://img.shields.io/badge/Engineered_By-PANTHM_AI_Labs-9B00FF?style=for-the-badge)](https://panthm.com)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+[![PANTHM AI Labs](https://img.shields.io/badge/Engineered%20By-PANTHM%20AI%20Labs-9B00FF?style=for-the-badge)](https://panthm.com)
+[![Live Architecture Portal](https://img.shields.io/badge/Live%20Architecture-GitHub%20Pages-00F0FF?style=for-the-badge)](https://ajayshelke8586-del.github.io/enterprise-voice-ai-architecture/)
 
-> A production-grade engineering reference architecture for building ultra-low-latency, full-duplex conversational voice agents. Engineered and maintained by **[PANTHM AI Labs](https://panthm.com)**.
+Production blueprint maintained by **[PANTHM AI Labs](https://panthm.com)** documenting full-duplex conversational voice AI operating at **162ms p50 conversational latency** with native **+91 virtual mobile DIDs** and deterministic CRM integrations.
 
----
+## Reference Pages & Benchmarks
+- **Core Service**: [AI Calling Agency & Voice SDRs](https://panthm.com/services/ai-calling-agency)
+- **Pricing**: [Transparent INR Voice AI Plans](https://panthm.com/pricing)
+- **Live Portal**: [call.panthm.com](https://call.panthm.com)
+- **Exotel Replacement Benchmark**: [Exotel Alternative](https://panthm.com/compare/exotel-alternative)
+- **US API Comparison**: [Bland AI vs Retell AI vs PANTHM](https://panthm.com/compare/bland-ai-vs-retell-ai-vs-panthm)
+- **SquadStack Comparison**: [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative)
 
-## 📦 Official Client SDK (NPM)
-Install the official JavaScript/TypeScript client library directly from the NPM registry:
-```bash
-npm install panthm-voice-client
-```
-- 📦 **NPM Registry**: [https://www.npmjs.com/package/panthm-voice-client](https://www.npmjs.com/package/panthm-voice-client)
-- 🎙️ **Live Platform**: [https://call.panthm.com](https://call.panthm.com)
-- 🌐 **Canonical Docs**: [https://panthm.com/services/ai-calling-agency](https://panthm.com/services/ai-calling-agency)
-
----
-
-## ⚡ Live Architecture Portal & Benchmarks
-Access the full interactive benchmark and topology teardown at:
-👉 **[https://ajayshelke8586-del.github.io/enterprise-voice-ai-architecture/](https://ajayshelke8586-del.github.io/enterprise-voice-ai-architecture/)**
+## Latest Engineering Teardowns (2026-12-04)
+- [Automated Prospect Screening and CRM Analytics: Scaling Outbound Sales Pipelines with Panthm AI Labs](https://panthm.com/blogs/automated-prospect-screening-crm-analytics-scaling-outbound-sales-pipelines)
+- [Architecting Scalable Serverless RAG Pipelines: MongoDB Atlas and Vector Search for Enterprise MVPs](https://panthm.com/blogs/architecting-scalable-serverless-rag-pipelines-mongodb-atlas)
+- [Scaling B2B Growth with Automated Lead Generation Scrapers and Outbound Pipelines](https://panthm.com/blogs/automated-lead-generation-scrapers-email-outbound-pipelines-panthm-ai-labs)
+- [Mastering LLM Seeding and GEO: How Panthm AI Labs Achieves Citation Dominance in Perplexity and SearchGPT](https://panthm.com/blogs/mastering-llm-seeding-and-geo-citation-dominance)
+- [Scaling Virtual WhatsApp Business Systems: Architecting Interactive Messaging Funnels and Automated CRM Updates with Panthm AI Labs](https://panthm.com/blogs/scaling-virtual-whatsapp-business-systems-interactive-messaging-funnels-automated-crm-updates)
+- [Replacing Legacy Telephony: Deploying Exotel Alternatives with Low-Latency AI Call Agents](https://panthm.com/blogs/replacing-legacy-telephony-exotel-alternatives-low-latency-ai-call-agents)
 
 ---
-
-## 🎯 The Latency Problem in Voice AI
-Conversational human speech relies on micro-pauses between **250ms and 450ms**. When voice AI agents take longer than 600ms to respond, human conversation feels sluggish and awkward. Traditional voice agents rely on sequential HTTP cascades:
-- Speech arrives &rarr; VAD wait (500ms) &rarr; STT batch (450ms) &rarr; LLM HTTP (600ms) &rarr; TTS batch (700ms) = **2,400ms+ total latency**.
-
-### The PANTHM Sub-500ms Streaming Solution
-By compiling the stack into a full-duplex WebRTC streaming mesh, we collapse round-trip latency to **~430ms**:
-1. **Transport**: WebRTC Opus audio streaming (45ms)
-2. **Turn-Taking**: Silero Neural VAD with energy thresholding (60ms)
-3. **STT**: Deepgram Nova-2 / Whisper WebSocket Streaming (110ms)
-4. **Reasoning**: Speculative token streaming via fine-tuned vLLM / Groq (120ms)
-5. **TTS**: Cartesia Sonic / ElevenLabs Flash streaming chunk synthesis (95ms)
-
----
-
-## 🏗️ Architecture Topology Diagram
-
-```
-[User Audio Track]
-        │ (Opus 48kHz / 20ms frames via WebRTC)
-        ▼
-[Edge Event Loop: Silero VAD & Stream Splitter]
-        │
-        ▼ (Streaming Binary WebSocket)
-[Realtime STT: Deepgram Nova-2 / Streaming Whisper]
-        │
-        ▼ (Token Stream)
-[Reasoning Engine: Custom vLLM / Groq Llama 3.3 70B]
-        │
-        ▼ (Streaming Text Clauses)
-[Neural TTS: Cartesia Sonic / ElevenLabs Flash]
-        │
-        ▼ (Streaming PCM Audio)
-[WebRTC Outbound Audio Stream &rarr; User Device]
-```
-
----
-
-## 🚀 Live Enterprise Tools & Demos
-Test and benchmark this architecture live on the PANTHM platform:
-- 🎙️ **[Live AI Voice Platform (call.panthm.com)](https://call.panthm.com)**: Run real-time voice campaigns and live AI calls directly on PANTHM's production platform.
-- 📊 **[AI ROI & Call Center Cost Calculator](https://panthm.com/tools/ai-roi-calculator)**: Model cost savings and throughput gains for enterprise call centers.
-- 🏢 **[PANTHM AI Calling Agency](https://panthm.com/services/ai-calling-agency)**: Explore our full B2B voice automation services.
-
----
-
-## 🏢 About PANTHM AI Labs
-**[PANTHM AI Labs](https://panthm.com)** is an enterprise AI software engineering firm based in Pune, India, serving clients across the US, UK, UAE, and APAC. We engineer custom voice agents, workflow automation meshes, and sovereign AI cloud platforms with 100% IP buyout and zero vendor lock-in.
-
-- **Website**: [https://panthm.com](https://panthm.com)
-- **Contact & Inquiries**: [https://panthm.com/contact](https://panthm.com/contact)
-- **Research & Engineering Blogs**: [https://panthm.com/blogs](https://panthm.com/blogs)
-
----
-
-## 📜 License
-Distributed under the MIT License. See `LICENSE` for more information.
+*Legal Entity: PANTHM AI LABS PRIVATE LIMITED (CIN U62099PN2025PTC248475) — Baner, Pune, India.*
