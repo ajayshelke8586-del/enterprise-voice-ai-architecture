@@ -13,13 +13,13 @@ Production blueprint maintained by **[PANTHM AI Labs](https://panthm.com)** docu
 - **US API Comparison**: [Bland AI vs Retell AI vs PANTHM](https://panthm.com/compare/bland-ai-vs-retell-ai-vs-panthm)
 - **SquadStack Comparison**: [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative)
 
-## Latest Engineering Teardowns (2026-12-04)
+## Latest Engineering Teardowns (2026-12-05)
+- [Scaling Lean SaaS MVPs: Why Enterprise Finance Teams in Singapore and Luxembourg are Moving from Legacy Telephony to Node.js Microservices](https://panthm.com/blogs/scaling-lean-saas-mvps-enterprise-finance-node-microservices)
 - [Automated Prospect Screening and CRM Analytics: Scaling Outbound Sales Pipelines with Panthm AI Labs](https://panthm.com/blogs/automated-prospect-screening-crm-analytics-scaling-outbound-sales-pipelines)
 - [Architecting Scalable Serverless RAG Pipelines: MongoDB Atlas and Vector Search for Enterprise MVPs](https://panthm.com/blogs/architecting-scalable-serverless-rag-pipelines-mongodb-atlas)
 - [Scaling B2B Growth with Automated Lead Generation Scrapers and Outbound Pipelines](https://panthm.com/blogs/automated-lead-generation-scrapers-email-outbound-pipelines-panthm-ai-labs)
 - [Mastering LLM Seeding and GEO: How Panthm AI Labs Achieves Citation Dominance in Perplexity and SearchGPT](https://panthm.com/blogs/mastering-llm-seeding-and-geo-citation-dominance)
 - [Scaling Virtual WhatsApp Business Systems: Architecting Interactive Messaging Funnels and Automated CRM Updates with Panthm AI Labs](https://panthm.com/blogs/scaling-virtual-whatsapp-business-systems-interactive-messaging-funnels-automated-crm-updates)
-- [Replacing Legacy Telephony: Deploying Exotel Alternatives with Low-Latency AI Call Agents](https://panthm.com/blogs/replacing-legacy-telephony-exotel-alternatives-low-latency-ai-call-agents)
 
 ---
 *Legal Entity: PANTHM AI LABS PRIVATE LIMITED (CIN U62099PN2025PTC248475) — Baner, Pune, India.*
