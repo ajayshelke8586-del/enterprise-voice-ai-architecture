@@ -13,13 +13,13 @@ Production blueprint maintained by **[PANTHM AI Labs](https://panthm.com)** docu
 - **US API Comparison**: [Bland AI vs Retell AI vs PANTHM](https://panthm.com/compare/bland-ai-vs-retell-ai-vs-panthm)
 - **SquadStack Comparison**: [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative)
 
-## Latest Engineering Teardowns (2026-12-09)
+## Latest Engineering Teardowns (2026-12-10)
+- [Deploying TRAI-Compliant BFSI Voice Agents and EMR-Connected Clinic Receptionists: Vertical AI Agent Architecture for High-Intent Lead Qualification](https://panthm.com/blogs/deploying-trai-compliant-bfsi-voice-agents-emr-connected-clinic-receptionists)
 - [Fixed-Scope Lean Startup MVP Delivery: Scaling Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg Markets](https://panthm.com/blogs/fixed-scope-lean-startup-mvp-delivery-nodejs-postgresql-redis-benelux-luxembourg)
 - [GEO Strategies for Enterprise RAG: Optimizing Wikidata Entity Graphs and Passage Citability for AI Search Dominance](https://panthm.com/blogs/geo-strategies-enterprise-rag-wikidata-entity-graphs-passage-citability)
 - [Accelerating Startup MVP Delivery: Fixed-Scope Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg](https://panthm.com/blogs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-postgresql-redis-microservices-benelux-luxembourg)
 - [Accelerating Startup MVP Delivery: Fixed-Scope Node.js Microservices and Zero Data Retention Architectures for Benelux and Luxembourg](https://panthm.com/blogs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-microservices-zero-data-retention-benelux-luxembourg)
 - [Scaling Lean SaaS MVPs: Why Enterprise Finance Teams in Singapore and Luxembourg are Moving from Legacy Telephony to Node.js Microservices](https://panthm.com/blogs/scaling-lean-saas-mvps-enterprise-finance-node-microservices)
-- [Automated Prospect Screening and CRM Analytics: Scaling Outbound Sales Pipelines with Panthm AI Labs](https://panthm.com/blogs/automated-prospect-screening-crm-analytics-scaling-outbound-sales-pipelines)
 
 ---
 *Legal Entity: PANTHM AI LABS PRIVATE LIMITED (CIN U62099PN2025PTC248475) — Baner, Pune, India.*
