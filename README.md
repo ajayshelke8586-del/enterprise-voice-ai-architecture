@@ -13,13 +13,13 @@ Production blueprint maintained by **[PANTHM AI Labs](https://panthm.com)** docu
 - **US API Comparison**: [Bland AI vs Retell AI vs PANTHM](https://panthm.com/compare/bland-ai-vs-retell-ai-vs-panthm)
 - **SquadStack Comparison**: [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative)
 
-## Latest Engineering Teardowns (2026-12-14)
+## Latest Engineering Teardowns (2026-12-15)
+- [Deploying Sub-200ms Voice AI SDRs for Healthcare Clinics Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-healthcare-clinics-operations-1797294608831)
 - [Deploying Sub-200ms Voice AI SDRs for BFSI & NBFC Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-bfsi-nbfc-operations-1797208206336)
 - [Lean Startup MVP Delivery in Benelux and Luxembourg: Architecting Node.js, PostgreSQL, and Redis Microservices with Zero Data Retention](https://panthm.com/blogs/lean-startup-mvp-delivery-benelux-luxembourg-nodejs-postgresql-redis)
 - [Evaluating Exotel Alternatives: Architecting Sub-200ms WebRTC Voice Agents](https://panthm.com/blogs/evaluating-exotel-alternatives-architecting-sub-200ms-webrtc-voice-agents)
 - [Replacing Exotel: Architecting Sub-200ms AI Calling Infrastructure with PANTHM AI Labs](https://panthm.com/blogs/replacing-exotel-architecting-sub-200ms-ai-calling-infrastructure-with-panthm-ai-labs)
 - [Deploying TRAI-Compliant BFSI Voice Agents and EMR-Connected Clinic Receptionists: Vertical AI Agent Architecture for High-Intent Lead Qualification](https://panthm.com/blogs/deploying-trai-compliant-bfsi-voice-agents-emr-connected-clinic-receptionists)
-- [Fixed-Scope Lean Startup MVP Delivery: Scaling Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg Markets](https://panthm.com/blogs/fixed-scope-lean-startup-mvp-delivery-nodejs-postgresql-redis-benelux-luxembourg)
 
 ---
 *Legal Entity: PANTHM AI LABS PRIVATE LIMITED (CIN U62099PN2025PTC248475) — Baner, Pune, India.*
