@@ -13,13 +13,13 @@ Production blueprint maintained by **[PANTHM AI Labs](https://panthm.com)** docu
 - **US API Comparison**: [Bland AI vs Retell AI vs PANTHM](https://panthm.com/compare/bland-ai-vs-retell-ai-vs-panthm)
 - **SquadStack Comparison**: [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative)
 
-## Latest Engineering Teardowns (2026-12-19)
+## Latest Engineering Teardowns (2026-12-20)
+- [Deploying Sub-200ms Voice AI SDRs for Legal & Compliance Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-legal-compliance-operations-1797726719101)
 - [Deploying Sub-200ms Voice AI SDRs for SaaS Enterprises Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-saas-enterprises-operations-1797640206082)
 - [Deploying Sub-200ms Voice AI SDRs for Logistics Dispatch Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-logistics-dispatch-operations-1797553806037)
 - [Deploying Sub-200ms Voice AI SDRs for Hospitality PMS Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-hospitality-pms-operations-1797467405440)
 - [Deploying Sub-200ms Voice AI SDRs for B2B Manufacturing Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-b2b-manufacturing-operations-1797381254467)
 - [Deploying Sub-200ms Voice AI SDRs for Healthcare Clinics Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-healthcare-clinics-operations-1797294608831)
-- [Deploying Sub-200ms Voice AI SDRs for BFSI & NBFC Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-bfsi-nbfc-operations-1797208206336)
 
 ---
 *Legal Entity: PANTHM AI LABS PRIVATE LIMITED (CIN U62099PN2025PTC248475) — Baner, Pune, India.*
