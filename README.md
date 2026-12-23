@@ -13,13 +13,13 @@ Production blueprint maintained by **[PANTHM AI Labs](https://panthm.com)** docu
 - **US API Comparison**: [Bland AI vs Retell AI vs PANTHM](https://panthm.com/compare/bland-ai-vs-retell-ai-vs-panthm)
 - **SquadStack Comparison**: [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative)
 
-## Latest Engineering Teardowns (2026-12-22)
+## Latest Engineering Teardowns (2026-12-23)
+- [Deploying Autonomous Workflow Agents for Healthcare Clinics Operations](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-healthcare-clinics-operations-1797985807099)
 - [Deploying Autonomous Workflow Agents for BFSI & NBFC Operations](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-bfsi-nbfc-operations-1797899406464)
 - [Deploying Autonomous Workflow Agents for Real Estate Operations](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-real-estate-operations-1797813007780)
 - [Deploying Sub-200ms Voice AI SDRs for Legal & Compliance Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-legal-compliance-operations-1797726719101)
 - [Deploying Sub-200ms Voice AI SDRs for SaaS Enterprises Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-saas-enterprises-operations-1797640206082)
 - [Deploying Sub-200ms Voice AI SDRs for Logistics Dispatch Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-logistics-dispatch-operations-1797553806037)
-- [Deploying Sub-200ms Voice AI SDRs for Hospitality PMS Operations](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-hospitality-pms-operations-1797467405440)
 
 ---
 *Legal Entity: PANTHM AI LABS PRIVATE LIMITED (CIN U62099PN2025PTC248475) — Baner, Pune, India.*
