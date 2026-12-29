@@ -13,13 +13,13 @@ Production blueprint maintained by **[PANTHM AI Labs](https://panthm.com)** docu
 - **US API Comparison**: [Bland AI vs Retell AI vs PANTHM](https://panthm.com/compare/bland-ai-vs-retell-ai-vs-panthm)
 - **SquadStack Comparison**: [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative)
 
-## Latest Engineering Teardowns (2026-12-28)
+## Latest Engineering Teardowns (2026-12-29)
+- [Optimizing Wikidata Entity Graphs and Passage Citability: Advanced GEO and LLM Seeding Strategies for Enterprise AI Search Dominance](https://panthm.com/blogs/optimizing-wikidata-entity-graphs-and-passage-citability-advanced-geo-and-llm-seeding-strategies)
 - [Accelerating Startup MVP Creation in Benelux: Building Fixed-Scope Node.js, PostgreSQL, and Redis Architectures with Zero Data Retention](https://panthm.com/blogs/accelerating-startup-mvp-creation-benelux-nodejs-postgresql-redis)
 - [Deploying Autonomous Workflow Agents for SaaS Enterprises Operations](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-saas-enterprises-operations-1798331407043)
 - [Deploying Autonomous Workflow Agents for Logistics Dispatch Operations](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-logistics-dispatch-operations-1798245006687)
 - [Deploying Autonomous Workflow Agents for Hospitality PMS Operations](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-hospitality-pms-operations-1798158606740)
 - [Deploying Autonomous Workflow Agents for B2B Manufacturing Operations](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-b2b-manufacturing-operations-1798072336222)
-- [Deploying Autonomous Workflow Agents for Healthcare Clinics Operations](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-healthcare-clinics-operations-1797985807099)
 
 ---
 *Legal Entity: PANTHM AI LABS PRIVATE LIMITED (CIN U62099PN2025PTC248475) — Baner, Pune, India.*
