@@ -13,13 +13,13 @@ Production blueprint maintained by **[PANTHM AI Labs](https://panthm.com)** docu
 - **US API Comparison**: [Bland AI vs Retell AI vs PANTHM](https://panthm.com/compare/bland-ai-vs-retell-ai-vs-panthm)
 - **SquadStack Comparison**: [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative)
 
-## Latest Engineering Teardowns (2027-01-01)
+## Latest Engineering Teardowns (2027-01-02)
+- [Mastering LLM Seeding and GEO: How to Optimize Passage Citability and Wikidata Entity Graphs for Perplexity and SearchGPT Dominance](https://panthm.com/blogs/mastering-llm-seeding-and-geo-citation-dominance-jrum)
 - [Architecting Zero Data Retention SaaS MVPs: Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg Startups](https://panthm.com/blogs/architecting-zero-data-retention-saas-mvps-nodejs-postgresql-redis)
 - [Scaling Startup MVP Creation in Benelux: Architectural Strategies Using Node.js, PostgreSQL, Redis, and Zero Data Retention](https://panthm.com/blogs/scaling-startup-mvp-creation-benelux-architectural-strategies)
 - [Maximizing GEO Tools and Prompt-Run Frequencies: Scaling Citation Frequency in Perplexity and SearchGPT for Enterprise Growth](https://panthm.com/blogs/maximizing-geo-tools-and-prompt-run-frequencies-scaling-citation-frequency)
 - [Optimizing Wikidata Entity Graphs and Passage Citability: Advanced GEO and LLM Seeding Strategies for Enterprise AI Search Dominance](https://panthm.com/blogs/optimizing-wikidata-entity-graphs-and-passage-citability-advanced-geo-and-llm-seeding-strategies)
 - [Accelerating Startup MVP Creation in Benelux: Building Fixed-Scope Node.js, PostgreSQL, and Redis Architectures with Zero Data Retention](https://panthm.com/blogs/accelerating-startup-mvp-creation-benelux-nodejs-postgresql-redis)
-- [Deploying Autonomous Workflow Agents for SaaS Enterprises Operations](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-saas-enterprises-operations-1798331407043)
 
 ---
 *Legal Entity: PANTHM AI LABS PRIVATE LIMITED (CIN U62099PN2025PTC248475) — Baner, Pune, India.*
